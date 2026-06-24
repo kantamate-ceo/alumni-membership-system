@@ -1,0 +1,5 @@
+frontend/
+tests/
+docs/
+*.md
+.git/

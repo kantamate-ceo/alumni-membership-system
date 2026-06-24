@@ -1,0 +1,15 @@
+node_modules/
+.env
+.env.local
+.env.*.local
+*.db
+*.db-wal
+*.db-shm
+data/
+logs/
+build/
+dist/
+.DS_Store
+coverage/
+*.log
+.vercel/
