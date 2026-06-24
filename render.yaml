@@ -1,0 +1,26 @@
+services:
+  - type: web
+    name: alumni-backend
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 5000
+      - key: DATABASE_URL
+        value: /app/data/alumni.db
+      - key: JWT_SECRET
+        generateValue: true
+      - key: JWT_REFRESH_SECRET
+        generateValue: true
+      - key: JWT_EXPIRES_IN
+        value: 7d
+      - key: ADMIN_EMAIL
+        value: admin@alumni.rsu.ac.th
+      - key: ADMIN_INITIAL_PASSWORD
+        value: Admin123!
+      - key: FRONTEND_URL
+        value: "*"
